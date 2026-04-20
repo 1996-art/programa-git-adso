@@ -1,2 +1,2 @@
-Nombre sergio asprilla 
-Correo sergiasprilla@gmail.com 
+Nombre: Sergio 
+Correo: sergiasprilla@gmail.com 
